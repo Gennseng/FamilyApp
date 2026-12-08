@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import api from "../../../lib/axios";
 import Navbar from "../../components/Navbar";
 import Meal from "../../components/Meal";
+import { Link } from "react-router";
 
 export default function Plan() {
     const [plan, setPlan] = useState([])
@@ -16,12 +17,21 @@ export default function Plan() {
             }
         }
         fetchPlan()
-    }, [])  
+    }, [])
+
+    async function handleDelete() {
+        if(!window.confirm("Clear plan?")) return
+        try {
+            await api.delete("/plan/list")
+            window.location.reload();
+        } catch(error) {
+            console.log(error)
+        }
+    }  
 
     return(
         <div>
             <Navbar />
-            
             { plan.length > 0 && (
                 <div>
                     {plan.map((meal)=> (
@@ -30,7 +40,9 @@ export default function Plan() {
                 </div>
             )}
             
-            { plan.length == 0 && <p>no plan here boss</p>}
+            { plan.length == 0 && <Link to={"/dinnerplan/create"}>Create Dinner Plan</Link>}
+            { plan.length > 0 && <Link to={"/dinnerplan/create"}>Add to Dinner Plan</Link>}
+            { plan.length > 0 && <button type="button" onClick={handleDelete}>Clear Dinner Plan</button>}
         </div>
     )
 }
