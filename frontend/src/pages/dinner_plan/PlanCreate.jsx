@@ -27,12 +27,12 @@ export default function PlanCreate() {
             await api.post("/plan", {
                 meal_id
             })
+            await api.post(`/plan/${meal_id}`)
             navigate("/dinnerplan")
         } catch (error) {
             console.log("Could not add meal to plan!", error)
         }
     }
-
 
     function handleRefresh() {
         window.location.reload();

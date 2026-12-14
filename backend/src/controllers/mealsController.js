@@ -104,3 +104,15 @@ export async function clearPlan (req,res) {
         res.status(500).json({ message:"500 Internal Server Error (This means it's not your fault! Don't panic!)" })
     }
 }
+
+// Set meal's last date had to today
+export async function updateDatetoToday (req, res) {
+    try {
+        const updatedMeal = await pool.query('UPDATE meals SET last_had = CURRENT_DATE WHERE meal_id = $1 RETURNING *', [req.params.id])
+        if (!updatedMeal) return res.status(404).json({ message: "No meal found!" })
+        res.status(200).json(updatedMeal.rows[0])
+    } catch (error) {
+        console.log("Error updating meal's date!", error)
+    }
+
+}

@@ -10,5 +10,5 @@ CREATE TABLE meals(
 );
 
 CREATE TABLE meal_plan(
-    meal_id INT REFERENCES meals(meal_id)
+    meal_id INT UNIQUE REFERENCES meals(meal_id)
 );
