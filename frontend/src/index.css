@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    background-color: #E1CA96;
+    color: #434A42;
+    font-family: 'Barlow', sans-serif;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    background-color: #626c66;
+    padding: 0;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 30px;
+}
+
+.navbar-links {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 0;
+}
+
+.navbar-item {
+    text-decoration: none;
+    color: #E1CA96;
+    font-weight: 600;
+    padding: 40px 20px;
+}
+
+.navbar-item:hover {
+    background-color: #3f4541;
+}
+
+.navbar-logo {
+    font-size: 50px;
+    font-weight: 700;
+    padding-right: 30px;
+}
