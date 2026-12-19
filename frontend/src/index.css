@@ -5,6 +5,7 @@ body {
     font-family: 'Barlow', sans-serif;
 }
 
+/* Navbar */
 .navbar {
     display: flex;
     flex-direction: row;
@@ -37,4 +38,40 @@ body {
     font-size: 50px;
     font-weight: 700;
     padding-right: 30px;
+}
+
+/* Meal Display */
+.meals {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.meal-card {
+    background-color: #918b76;
+    padding: 30px;
+    margin: 10px 100px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #f5e5bf;
+}
+
+.meal-card:hover {
+    background-color: #696455
+}
+
+.meal-name {
+    font-size: 35px;
+    font-weight: 800;
+}
+
+.meal-meat {
+    font-size: 25px;
+    font-weight: 500;
+    margin-block: 17px;
+}
+
+.meal-details > p {
+    font-size: 15px;
+    margin-block: 5px 0;
 }

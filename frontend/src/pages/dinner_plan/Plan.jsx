@@ -33,7 +33,7 @@ export default function Plan() {
         <div>
             <Navbar />
             { plan.length > 0 && (
-                <div>
+                <div className="meals">
                     {plan.map((meal)=> (
                         <Meal key={ meal.meal_id } meal={meal}/>
                     ))}

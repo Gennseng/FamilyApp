@@ -25,7 +25,7 @@ export default function MealList () {
             <Navbar />
             <Link to={"/dinners/create"}>Add a Meal</Link>
             {meals.length > 0 && (
-                <div>
+                <div className="meals">
                     {meals.map((meal) => (
                         <>
                             <Meal key={meal.meal_id} meal={meal} />

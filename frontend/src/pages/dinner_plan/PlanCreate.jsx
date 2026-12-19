@@ -41,7 +41,7 @@ export default function PlanCreate() {
     return(
         <div>
             <Navbar />
-                <div>
+                <div className="meals">
                     {meal.map((meal)=> (
                         <Meal key={ meal.meal_id } meal={meal}/>
                     ))}
