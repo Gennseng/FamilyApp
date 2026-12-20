@@ -75,3 +75,77 @@ body {
     font-size: 15px;
     margin-block: 5px 0;
 }
+
+.meal-list {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Buttons */
+.link-button {
+    background-color: #918b76;
+    margin: 20px 100px;
+    width: fit-content;
+    padding: 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #f5e5bf;
+    font-weight: 700;
+}
+
+.link-button:hover {
+    background-color: #696455
+}
+
+/* Forms */
+.create-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.create-form > h2 {
+    text-align: center;
+}
+
+.meal-form {
+    background-color: #626c66;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+    align-items: center;
+    width: fit-content;
+    gap: 20px;
+}
+
+.name-meat {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+}
+
+.book-page {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+
+}
+
+.form-name {
+    font-size: 50px;
+    margin: 25px;
+    font-weight: 750;
+    color: #626c66;
+}
+
+label {
+    color: #E1CA96;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+

@@ -21,9 +21,10 @@ export default function MealList () {
 
 
     return(
-        <div>
+        <div className="meal-list">
             <Navbar />
-            <Link to={"/dinners/create"}>Add a Meal</Link>
+            <Link to={"/dinners/create"} className="link-button">Add a Meal</Link>
+
             {meals.length > 0 && (
                 <div className="meals">
                     {meals.map((meal) => (
