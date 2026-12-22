@@ -30,8 +30,11 @@ export default function Plan() {
     }  
 
     return(
-        <div>
+        <div className="meal-list">
             <Navbar />
+            { plan.length == 0 && <Link to={"/dinnerplan/create"} className="link-button">Create Dinner Plan</Link>}
+            { plan.length > 0 && <Link to={"/dinnerplan/create"} className="link-button">Add to Dinner Plan</Link>}
+            
             { plan.length > 0 && (
                 <div className="meals">
                     {plan.map((meal)=> (
@@ -39,10 +42,8 @@ export default function Plan() {
                     ))}
                 </div>
             )}
-            
-            { plan.length == 0 && <Link to={"/dinnerplan/create"}>Create Dinner Plan</Link>}
-            { plan.length > 0 && <Link to={"/dinnerplan/create"}>Add to Dinner Plan</Link>}
-            { plan.length > 0 && <button type="button" onClick={handleDelete}>Clear Dinner Plan</button>}
+        
+            { plan.length > 0 && <button type="button" onClick={handleDelete} className="clear-dinner">Clear Dinner Plan</button>}
         </div>
     )
 }

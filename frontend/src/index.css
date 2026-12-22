@@ -148,4 +148,21 @@ label {
     font-weight: 600;
 }
 
+/* Plan Create */
+.options {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+}
+
+button {
+    padding: 10px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button.clear-dinner {
+    align-self: center;
+}
 

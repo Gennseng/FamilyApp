@@ -74,7 +74,7 @@ export async function getMealPlan (req, res) {
 // GET random meal, based on conditions
 export async function getRandomMeal (req, res) {
     try {
-        const meal = await pool.query('SELECT * FROM meals ORDER BY RANDOM() LIMIT 1')
+        const meal = await pool.query('SELECT meals.* FROM meals WHERE NOT EXISTS ( SELECT meal_id FROM meal_plan WHERE meal_plan.meal_id = meals.meal_id) ORDER BY RANDOM() LIMIT 1')
         res.status(200).json(meal.rows)
     } catch (error) {
         console.log("Error retrieving meal, ", error)
