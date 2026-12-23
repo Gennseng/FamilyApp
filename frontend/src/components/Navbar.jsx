@@ -7,7 +7,7 @@ export default function Navbar() {
                 <Link to={"/dinners"} className="navbar-item">Dinners</Link>
                 <Link to={"/dinnerplan"} className="navbar-item">Dinner Plan</Link>
             </div>
-            <span className="navbar-logo">Family App</span>
+            <Link to={"/"} className="navbar-logo">Family App</Link>
         </nav>
     )
 }

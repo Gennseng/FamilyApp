@@ -1,4 +1,5 @@
 import { Route, Routes } from "react-router"
+import Index from "./pages"
 import MealList from "./pages/dinners/MealList"
 import MealCreate from "./pages/dinners/MealCreate"
 import MealUpdate from "./pages/dinners/MealUpdate"
@@ -9,6 +10,8 @@ export default function App () {
     return(
         <>
             <Routes>
+                <Route path="/" element={<Index />}></Route>
+
                 <Route path="/dinners" element={<MealList />} />
                 <Route path="/dinners/create" element={<MealCreate />} />
                 <Route path="/dinners/:id" element={<MealUpdate />} />
